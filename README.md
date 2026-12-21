@@ -10,6 +10,10 @@
 
 I’m a Web Application Development (DAW) graduate in Madrid, looking for a junior software development role. I like building things you can actually try, from voice interfaces to maps and browser games.
 
+## How I develop
+
+I use agentic coding workflows with Codex in my projects. I’m interested in making those workflows reproducible: define a small task, review the proposed changes, then check the result with tests.
+
 ## Selected projects
 
 ### [Thermovoz · Alexa skill](https://github.com/uldrens0v/thermomix)
