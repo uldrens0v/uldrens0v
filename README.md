@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="Hi, I’m Andrés. Web apps, backends and small automations. DAW graduate based in Madrid." width="1000">
+  <img src="./assets/profile-banner.svg" alt="Hi, I’m Andrés. Junior software developer. Python, APIs and AI-assisted development. Based in Madrid." width="1000">
 </p>
 
 <p align="center">
@@ -8,7 +8,9 @@
   <a href="#toolbox">Toolbox</a>
 </p>
 
-I’m a Web Application Development (DAW) graduate in Madrid, looking for a junior software development role. I like building things you can actually try, from voice interfaces to maps and browser games.
+**Junior Software Developer | Python, APIs & AI-assisted development**
+
+Based in Madrid and looking for a junior software role. I build backends and web apps you can try, from voice interfaces to maps and browser games.
 
 ## How I develop
 
@@ -17,7 +19,7 @@ I use agentic coding workflows with Codex in my projects. I’m interested in ma
 ## Selected projects
 
 ### [Thermovoz · Alexa skill](https://github.com/uldrens0v/thermomix)
-**Speak your ingredients, get recipe ideas.** For my DAW final project, I built an Alexa skill that matches ingredients you have at home with Thermomix recipes.
+**Speak your ingredients, get recipe ideas.** I built an Alexa skill that matches ingredients you have at home with Thermomix recipes.
 
 `Python` · `FastAPI` · `PostgreSQL` · `AWS Lambda`
 
