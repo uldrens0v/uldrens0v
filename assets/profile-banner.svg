@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-labelledby="title desc">
+<title id="title">Andrés Carrero Fraile · Developer portfolio</title><desc id="desc">A little lilac robot waves next to a terminal on a pastel background.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#f6efff"/><stop offset="1" stop-color="#e0f7f0"/></linearGradient><pattern id="dots" width="25" height="25" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.5" fill="#604e85" opacity=".18"/></pattern></defs>
+<rect width="1000" height="260" rx="26" fill="url(#bg)"/><rect width="1000" height="260" rx="26" fill="url(#dots)"/>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<rect x="60" y="46" width="168" height="30" rx="15" fill="#e1d3fa"/><text x="78" y="66" fill="#473766" font-size="13" font-weight="700" letter-spacing="2">DEVELOPER NOTES</text>
+<text x="60" y="136" fill="#211935" font-size="49" font-weight="750">Hi, I’m Andrés.</text>
+<text x="63" y="175" fill="#4a3c61" font-size="21">Web apps, backends &amp; small automations</text>
+<text x="63" y="209" fill="#4a3c61" font-size="16">DAW graduate · Madrid, Spain</text>
+</g>
+<g stroke="#372a57" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="640" y="88" width="151" height="104" rx="15" fill="#fffdfd"/><path d="M642 113h147" fill="none"/><circle cx="658" cy="101" r="2" fill="#efb0ce"/><circle cx="669" cy="101" r="2" fill="#edc570"/><circle cx="680" cy="101" r="2" fill="#88c9b0"/>
+<path d="m665 139 11 10-11 10m19 4h31" fill="none"/>
+<path d="M864 92V74m39 60 17-11 5-18m-72 74h42" fill="none"/><circle cx="864" cy="68" r="7" fill="#f3a9c8"/>
+<rect x="823" y="91" width="82" height="66" rx="22" fill="#c6aff1"/><rect x="835" y="106" width="58" height="36" rx="13" fill="#fffdfd"/><circle cx="851" cy="121" r="2" fill="#372a57"/><circle cx="877" cy="121" r="2" fill="#372a57"/><path d="M858 129q6 6 12 0" fill="none"/>
+</g>
+<g fill="#855ba5"><path d="M603 69l4 9 10 4-10 4-4 9-4-9-10-4 10-4z"/><path d="M811 181l4 9 10 4-10 4-4 9-4-9-10-4 10-4z"/><path d="M938 59l3 7 8 3-8 3-3 7-3-7-8-3 8-3z"/></g></svg>
