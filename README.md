@@ -1,39 +1,19 @@
-# Andres Carrero Fraile
+# Andrés Carrero Fraile
 
-Full-stack developer located in Madrid, Spain.
-## Stack
+Web Application Development (DAW) graduate based in Madrid. I build web apps and backends, and I’m looking for a junior software development role.
 
-<div align="center">
-<table>
-<tr>
-<th>Backend</th>
-<th>Frontend</th>
-<th>DevOps</th>
-<th>Databases</th>
-</tr>
-<tr>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=php,java,cs&perline=3" alt="Backend"/>
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,vue&perline=3" alt="Frontend"/>
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=docker,aws&perline=2" alt="DevOps"/>
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&perline=3" alt="Databases"/>
-</td>
-</tr>
-</table>
-</div>
+## Selected projects
 
-## Currently
+### [EcoSombra Madrid](https://github.com/uldrens0v/ecosombra)
+Team project for the EcoTech Challenge. It's a web map that estimates where buildings cast shade at a given time and compares the shortest walking route with one that prioritises shade.
 
-- Building full-stack projects
-- Working with Docker, AWS and Google Cloud
-- Developing Minecraft modding tools
+### [Tower Defense](https://github.com/uldrens0v/tower_defense)
+A browser game built with TypeScript. Play in your browser and place towers to defend against waves of enemies.
 
-## Contact
+## Tools I use
 
-[LinkedIn](https://www.linkedin.com/in/acarrerofraile/) | [Portfolio](https://personal-website-rose-nine-89.vercel.app/) | acarrerofraile@gmail.com
+- **Backend and data:** Java, Python, FastAPI, SQL, MySQL and PostgreSQL
+- **Web:** HTML, CSS, JavaScript and TypeScript
+- **Workflow:** Git and Docker
+
+[LinkedIn](https://www.linkedin.com/in/acarrerofraile/)
