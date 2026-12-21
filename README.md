@@ -1,25 +1,34 @@
-# Andrés Carrero Fraile
+<p align="center">
+  <img src="./assets/profile-banner.svg" alt="Hi, I’m Andrés. Web apps, backends and small automations. DAW graduate based in Madrid." width="1000">
+</p>
 
-Web Application Development (DAW) graduate based in Madrid. I build web apps and backends, and I’m looking for a junior software development role.
+<p align="center">
+  <a href="https://www.linkedin.com/in/acarrerofraile/">LinkedIn</a> ·
+  <a href="#-selected-projects">Projects</a> ·
+  <a href="#-toolbox">Toolbox</a>
+</p>
 
-## Selected projects
+I’m a Web Application Development (DAW) graduate in Madrid, looking for a junior software development role. I like building things you can actually try, from voice interfaces to maps and browser games.
 
-### [Thermovoz · Alexa skill](https://github.com/uldrens0v/thermomix)
-Final project for DAW. Tell Alexa what ingredients you have and the skill suggests Thermomix recipes. Built with Python, FastAPI, PostgreSQL and AWS Lambda.
+## 🌱 Selected projects
 
-### Telegram gym bot
-Personal project for managing gym class bookings from Telegram.
+### 🎙️ [Thermovoz · Alexa skill](https://github.com/uldrens0v/thermomix)
+**Speak your ingredients, get recipe ideas.** For my DAW final project, I built an Alexa skill that matches ingredients you have at home with Thermomix recipes.
 
-### [EcoSombra Madrid](https://github.com/uldrens0v/ecosombra)
-Team project for the EcoTech Challenge. It's a web map that estimates where buildings cast shade at a given time and compares the shortest walking route with one that prioritises shade.
+`Python` · `FastAPI` · `PostgreSQL` · `AWS Lambda`
 
-### [Tower Defense](https://github.com/uldrens0v/tower_defense)
-A browser game built with TypeScript. Play in your browser and place towers to defend against waves of enemies.
+### 🤖 Telegram gym bot
+A personal Telegram bot project for managing gym class bookings without switching apps.
 
-## Tools I use
+### 🍃 [EcoSombra Madrid](https://github.com/uldrens0v/ecosombra)
+**What if the fastest route isn’t the coolest?** Our EcoTech Challenge team built a map that estimates building shadows at different times of day and compares the shortest walking route with one that prioritises shade.
+
+### 🏰 [Tower Defense](https://github.com/uldrens0v/tower_defense)
+A TypeScript game for the browser: place towers and defend against waves of enemies.
+
+## 🧰 Toolbox
 
 - **Backend and data:** Java, Python, FastAPI, SQL, MySQL and PostgreSQL
 - **Web:** HTML, CSS, JavaScript and TypeScript
 - **Workflow:** Git and Docker
-
-[LinkedIn](https://www.linkedin.com/in/acarrerofraile/)
+- **Certification:** Microsoft Certified: Azure Data Fundamentals (DP-900)
