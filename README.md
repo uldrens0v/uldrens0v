@@ -21,7 +21,7 @@ I’m a Web Application Development (DAW) graduate in Madrid, looking for a juni
 A personal Telegram bot project for managing gym class bookings without switching apps.
 
 ### 🍃 [EcoSombra Madrid](https://github.com/uldrens0v/ecosombra)
-**What if the fastest route isn’t the coolest?** Our EcoTech Challenge team built a map that estimates building shadows at different times of day and compares the shortest walking route with one that prioritises shade.
+**What if the fastest route isn’t the coolest?** We built this at EcoTech Challenge, a hackathon organised by Fad Juventud. The app is a map that estimates building shadows at different times of day and compares the shortest walking route with one that prioritises shade.
 
 ### 🏰 [Tower Defense](https://github.com/uldrens0v/tower_defense)
 A TypeScript game for the browser: place towers and defend against waves of enemies.
